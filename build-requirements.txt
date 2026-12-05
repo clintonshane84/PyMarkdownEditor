@@ -1,4 +1,4 @@
-pyinstaller>=6.10
+pyinstaller>=6.22.3
 # Optional: speed up PyInstaller collection on CI
-setuptools>=70.0
-wheel>=0.43
+setuptools>=84.2.1
+wheel>=0.48.0

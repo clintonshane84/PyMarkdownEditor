@@ -1,9 +1,9 @@
 # GUI toolkit
-PyQt6>=6.10.0
-PyQt6-WebEngine>=6.10.0
+PyQt6>=6.12.1
+PyQt6-WebEngine>=6.140.1
 
 # Markdown rendering and code highlighting
-Markdown>=3.6
-Pygments>=2.19.2
+Markdown>=3.11.4
+Pygments>=2.21.0
 
-pymdown-extensions>=10.0
+pymdown-extensions>=13.1.2

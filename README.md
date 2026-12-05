@@ -188,7 +188,7 @@ pip install -r requirements.txt
 python -m pymd
 ```
 
-Python 3.10+ recommended.
+Python 3.11+ required (3.13 recommended).
 
 ---
 

@@ -169,7 +169,7 @@ Agents are structured tools, not chatbots.
 * Chapter scaffolding
 * Terminology consistency via project retrieval
 
-Future agents may include:
+Future agents will include:
 
 * Technical Writer
 * Summariser / Task Extractor
@@ -180,7 +180,7 @@ Future agents may include:
 
 ## Phase 4 — Editor-Integrated Agent Console
 
-AI must feel native, not bolted on.
+AI must feel native, not bolted on. Sadly it does gives super powers so there is no denying that.
 
 ### Agent Panel (Dock)
 
@@ -480,6 +480,7 @@ Namespace pattern:
 
 * Offline-first remains default.
 * No AI dependency required.
+* Local AI must be supported of like Ollama. An adapter can be provided for integrators.
 * Deterministic tests (AI fully mockable).
 * API keys stored securely (OS keyring).
 * Clear visibility of transmitted content.
